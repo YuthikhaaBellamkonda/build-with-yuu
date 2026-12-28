@@ -1,0 +1,12 @@
+adjective1 = input("Enter an adjective: ")
+adjective2 = input("Enter another adjective: ")
+noun = input("Enter a noun: ")
+verb = input("Enter a verb: ")
+adjective11 = input("Enter an adjective: ")
+noun11 = input("Enter a noun: ")
+verb11 = input("Enter a verb: ")
+adjective22 = input("Enter another adjective: ")
+
+print(f"Welcome to Mad Libs! Let's create a fun story together. Please provide the following words:")
+print(f"I {adjective1} programming language. It is a {adjective2} language that allows me to {verb} and create amazing things with {noun}. ")
+print(f"I went to the store and bought a {adjective11} {noun11}. Then I decided to {verb11} it because it was so {adjective22}. ")
